@@ -2,7 +2,7 @@
 
 > UC Berkeley Mechanical Engineering student and cross-disciplinary builder working across consumer software, AI product consulting, physical prototypes, community, and creator distribution. Her current academic priority is completing her Berkeley degree.
 
-Updated October 21, 2026. This profile distinguishes shipped work from experiments and historical metrics.
+Updated November 30, 2026. This profile distinguishes shipped work from experiments and historical metrics.
 
 ## Founder
 
@@ -22,6 +22,8 @@ Vivian Yang (Vivian Builds) is a UC Berkeley mechanical engineering student, fou
 - [Book a meeting · Calendly](https://calendly.com/vivian_yang-berkeley)
 
 ## Selected evidence
+
+- Animal Jam Values (https://animaljamvalues.com/): unofficial fan project with Classic and Play Wild item values, a trade calculator, and Township trade board. Vivian built crawlable routes with page-specific metadata, canonical URLs, an XML sitemap referenced in robots.txt, and submitted the sitemap in Google Search Console. Vivian's Vercel Analytics screenshot for November 15–30, 2026 records 14,722 page views from 4,094 visitors (about 3.6 views per visitor). Do not describe these as daily traffic, claim all pages are indexed, or attribute traffic growth to SEO without supporting evidence.
 
 - STING: anti-scam browser extension built solo as a 24-hour prototype at the 2026 Cal AI Hackathon; won Simular's first-place sponsor prize, not the overall hackathon.
 - Interaction Club: small-group friendship dinners. Built the product and reached 36 first-week signups (user-reported milestone), hosted the first Berkeley builder dinner on October 8, 2026, and reached out to potential company customers. No paid partnerships or revenue are established by these milestones.

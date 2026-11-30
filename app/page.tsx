@@ -123,7 +123,7 @@ const builds = [
 ];
 
 
-const projectOrder = ["Skein", "Animal Jam Values", "Money Meow", "ByoGlo", "Oski Sorting Trash Can", "STING", "DopaMINE", "Cookie Jar", "CareSide"];
+const projectOrder = ["Skein", "Money Meow", "ByoGlo", "Oski Sorting Trash Can", "STING", "DopaMINE", "Cookie Jar", "CareSide"];
 
 export default function PortfolioPage() {
   return <main className="studio">
@@ -164,7 +164,7 @@ export default function PortfolioPage() {
       </article>
       <aside className="founder-interviews" aria-labelledby="interviews-title">
         <div><p className="kicker">Taking the idea into the room</p><h3 id="interviews-title">Founder interviews.</h3><p>My work on Cloak led to interviews with accelerator and fellowship teams.</p></div>
-        <div className="interview-names">{["Z Fellows", "Entrepreneurs First", "The Tech Bros", "Antler Singapore", "FC Build", "a16z Alpha Fellowship"].map(name => <span key={name}>{name}</span>)}</div>
+        <div className="interview-names">{["Z Fellows", "Entrepreneurs First", "The Tech Bros", "Antler Singapore", "Foundation Capital Build", "a16z Alpha Fellowship"].map(name => <span key={name}>{name}</span>)}</div>
       </aside>
     </section>
     <section id="creator" className="creator-section">
@@ -177,6 +177,20 @@ export default function PortfolioPage() {
     </section>
     <section id="builds" className="gallery-section">
       <div className="section-head"><p className="kicker">The rest of the workshop</p><h2>A little curiosity.<br /><em>A lot of projects.</em></h2></div>
+      <article id="animal-jam-values" className="feature ajvalues-feature" aria-labelledby="ajvalues-title">
+        <a className="feature-visual" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer"><img src="/projects/animal-jam-values.jpg" alt="Animal Jam Values item catalog and trade calculator" loading="lazy" /><span>Classic + Play Wild · Explore the site ↗</span></a>
+        <div className="feature-info">
+          <p className="kicker">Built for Jammers · Product + SEO</p>
+          <h3 id="ajvalues-title">Animal Jam<br /><em>Values.</em></h3>
+          <p>I built searchable item values for Animal Jam Classic and Play Wild, a trade calculator, and the Township trade board to help players compare offers and find trades.</p>
+          <dl className="ajvalues-traction"><div><dt>14,722</dt><dd>page views</dd></div><div><dt>4,094</dt><dd>visitors</dd></div><div><dt>3.6</dt><dd>views per visitor</dd></div></dl>
+          <p className="ajvalues-snapshot">Vercel Analytics · November 15–30, 2026.<br />Views per visitor rounded.</p>
+          <h4 className="ajvalues-seo-title">The discovery work</h4>
+          <ul className="ajvalues-seo"><li>Built crawlable calculator, trade-board, and item-value routes with page-specific titles and descriptions.</li><li>Added canonical URLs and an XML sitemap referenced in robots.txt.</li><li>Submitted the sitemap through Google Search Console.</li></ul>
+          <a className="text-link" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer">Explore Animal Jam Values ↗</a>
+          <p className="ajvalues-disclaimer">Unofficial fan project. Item values are estimates.</p>
+        </div>
+      </article>
       <div className="project-grid">{projectOrder.map(title => builds.find(build => build.title === title)!).map(build => <article className={`project ${build.image ? "" : "project-text"}`} key={build.title}>
         {build.image && <div className="project-image"><img src={build.image} alt={build.imageAlt} loading="lazy" /></div>}
         <div className="project-description"><p className="kicker">{build.meta}</p><h3>{build.title}</h3><p>{build.copy}</p>{build.href && <a className="text-link" href={build.href} target="_blank" rel="noreferrer">{build.linkLabel} ↗</a>}</div>
