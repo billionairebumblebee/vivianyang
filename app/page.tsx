@@ -154,13 +154,27 @@ export default function PortfolioPage() {
     </header>
     <section id="work" className="work-section">
       <div className="section-head"><p className="kicker">Founder, from the first line of code</p><h2>Startups.</h2><p>From building the product to finding its first users. Here’s how far I’ve taken each.</p></div>
-      <article className="feature cloak-feature">
-        <a className="feature-visual" href="https://cloak.build/" target="_blank" rel="noreferrer"><img src="/cloak-site-preview.png" alt="Cloak privacy product website" loading="lazy" /></a>
-        <div className="feature-info"><p className="kicker">Consumer software · Founder</p><h3>Cloak</h3><p>Consumer privacy, built from the ground up. I shipped a Chrome extension and built the website, free trial, checkout, activation, and support around it.</p><div className="project-facts"><span><b>131</b> reported Chrome installs<small>September 2026 snapshot</small></span><span><b>Shipped</b> Chrome Web Store</span></div><ol className="venture-milestones"><li>Interviewed shoppers and shaped the privacy product.</li><li>Launched Chrome; built the Safari version.</li><li>Built a complete trial-to-paid activation flow.</li></ol><a className="text-link" href="https://cloak.build/" target="_blank" rel="noreferrer">Explore Cloak ↗</a><details><summary>Behind the build</summary><p>I defined the product, directed AI-assisted implementation, debugged, and tested browser protections. Shipping also meant handling billing, activation, and user support.</p></details></div>
+      <article id="animal-jam-values" className="feature ajvalues-feature" aria-labelledby="ajvalues-title">
+        <a className="feature-visual" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer"><img src="/projects/animal-jam-values.jpg" alt="Animal Jam Values item catalog and trade calculator" loading="lazy" /><span>Classic + Play Wild · Explore the site ↗</span></a>
+        <div className="feature-info">
+          <p className="kicker">Built for Jammers · Product + SEO</p>
+          <h3 id="ajvalues-title">Animal Jam<br /><em>Values.</em></h3>
+          <p>I built searchable item values for Animal Jam Classic and Play Wild, a trade calculator, and the Township trade board to help players compare offers and find trades.</p>
+          <dl className="ajvalues-traction"><div><dt>14,722</dt><dd>page views</dd></div><div><dt>4,094</dt><dd>visitors</dd></div><div><dt>3.6</dt><dd>views per visitor</dd></div></dl>
+          <p className="ajvalues-snapshot">Vercel Analytics · November 15–30, 2026.<br />Views per visitor rounded.</p>
+          <h4 className="ajvalues-seo-title">The discovery work</h4>
+          <ul className="ajvalues-seo"><li>Built crawlable calculator, trade-board, and item-value routes with page-specific titles and descriptions.</li><li>Added canonical URLs and an XML sitemap referenced in robots.txt.</li><li>Submitted the sitemap through Google Search Console.</li></ul>
+          <a className="text-link" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer">Explore Animal Jam Values ↗</a>
+          <p className="ajvalues-disclaimer">Unofficial fan project. Item values are estimates.</p>
+        </div>
       </article>
       <article className="feature interaction-feature">
         <div className="feature-info"><p className="kicker">Product + community · Founder</p><h3>Interaction<br />Club</h3><p>Turning “we should hang out” into an actual table of people. I built the signup and matching experience, recruited the community, and hosted the first Berkeley builder dinner myself.</p><div className="project-facts"><span><b>40+</b> community signups<small>Verified November 16, 2026</small></span><span><b>Top 10</b> SCET hackathon finalist</span></div><ol className="venture-milestones"><li>Built and launched the product in one week.</li><li>Hosted the first dinner on October 8, 2026.</li><li>Pitched solo at the SCET Innovation Intelligence Hackathon.</li></ol><a className="text-link" href="https://www.interaction.club/" target="_blank" rel="noreferrer">You’re invited ↗</a></div>
         <a className="feature-visual" href="https://www.interaction.club/" target="_blank" rel="noreferrer"><img src="/interaction-club-preview.jpg" alt="Interaction Club’s playful invitation website" loading="lazy" /></a>
+      </article>
+      <article className="feature cloak-feature">
+        <a className="feature-visual" href="https://cloak.build/" target="_blank" rel="noreferrer"><img src="/cloak-site-preview.png" alt="Cloak privacy product website" loading="lazy" /></a>
+        <div className="feature-info"><p className="kicker">Consumer software · Founder</p><h3>Cloak</h3><p>Consumer privacy, built from the ground up. I shipped a Chrome extension and built the website, free trial, checkout, activation, and support around it.</p><div className="project-facts"><span><b>131</b> reported Chrome installs<small>September 2026 snapshot</small></span><span><b>Shipped</b> Chrome Web Store</span></div><ol className="venture-milestones"><li>Interviewed shoppers and shaped the privacy product.</li><li>Launched Chrome; built the Safari version.</li><li>Built a complete trial-to-paid activation flow.</li></ol><a className="text-link" href="https://cloak.build/" target="_blank" rel="noreferrer">Explore Cloak ↗</a><details><summary>Behind the build</summary><p>I defined the product, directed AI-assisted implementation, debugged, and tested browser protections. Shipping also meant handling billing, activation, and user support.</p></details></div>
       </article>
       <aside className="founder-interviews" aria-labelledby="interviews-title">
         <div><p className="kicker">Taking the idea into the room</p><h3 id="interviews-title">Founder interviews.</h3><p>My work on Cloak led to interviews with accelerator and fellowship teams.</p></div>
@@ -177,28 +191,14 @@ export default function PortfolioPage() {
     </section>
     <section id="builds" className="gallery-section">
       <div className="section-head"><p className="kicker">The rest of the workshop</p><h2>A little curiosity.<br /><em>A lot of projects.</em></h2></div>
-      <article id="animal-jam-values" className="feature ajvalues-feature" aria-labelledby="ajvalues-title">
-        <a className="feature-visual" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer"><img src="/projects/animal-jam-values.jpg" alt="Animal Jam Values item catalog and trade calculator" loading="lazy" /><span>Classic + Play Wild · Explore the site ↗</span></a>
-        <div className="feature-info">
-          <p className="kicker">Built for Jammers · Product + SEO</p>
-          <h3 id="ajvalues-title">Animal Jam<br /><em>Values.</em></h3>
-          <p>I built searchable item values for Animal Jam Classic and Play Wild, a trade calculator, and the Township trade board to help players compare offers and find trades.</p>
-          <dl className="ajvalues-traction"><div><dt>14,722</dt><dd>page views</dd></div><div><dt>4,094</dt><dd>visitors</dd></div><div><dt>3.6</dt><dd>views per visitor</dd></div></dl>
-          <p className="ajvalues-snapshot">Vercel Analytics · November 15–30, 2026.<br />Views per visitor rounded.</p>
-          <h4 className="ajvalues-seo-title">The discovery work</h4>
-          <ul className="ajvalues-seo"><li>Built crawlable calculator, trade-board, and item-value routes with page-specific titles and descriptions.</li><li>Added canonical URLs and an XML sitemap referenced in robots.txt.</li><li>Submitted the sitemap through Google Search Console.</li></ul>
-          <a className="text-link" href="https://animaljamvalues.com/" target="_blank" rel="noreferrer">Explore Animal Jam Values ↗</a>
-          <p className="ajvalues-disclaimer">Unofficial fan project. Item values are estimates.</p>
-        </div>
-      </article>
-      <div className="project-grid">{projectOrder.map(title => builds.find(build => build.title === title)!).map(build => <article className={`project ${build.image ? "" : "project-text"}`} key={build.title}>
-        {build.image && <div className="project-image"><img src={build.image} alt={build.imageAlt} loading="lazy" /></div>}
+      <div className="project-grid">{projectOrder.map(title => builds.find(build => build.title === title)!).map(build => <article className="project" key={build.title}>
+        <div className={`project-image ${build.image ? "" : "project-placeholder"}`}>{build.image ? <img src={build.image} alt={build.imageAlt} loading="lazy" /> : <span aria-hidden="true">{build.title.charAt(0)}</span>}</div>
         <div className="project-description"><p className="kicker">{build.meta}</p><h3>{build.title}</h3><p>{build.copy}</p>{build.href && <a className="text-link" href={build.href} target="_blank" rel="noreferrer">{build.linkLabel} ↗</a>}</div>
       </article>)}</div>
     </section>
     <section id="experience" className="about-section">
       <div><p className="kicker">A little more about me</p><h2>Engineering mind.<br /><em>Creative energy.</em></h2><p>I study mechanical engineering at UC Berkeley. My work moves between consumer software, physical prototypes, community, and content.</p><a className="text-link" href={resume}>Request my résumé ↗</a></div>
-      <div className="experience-list"><article><h3>Piedmont Consulting Group</h3><p>Co-leading a six-person Berkeley team on Orcana AI’s product, onboarding, research, and go-to-market work.</p></article><article><h3>Engineering beyond the screen</h3><p>Berkeley Lab technical programs, workflow automation, and a team-built sorting-trash-can prototype using CAD, Arduino, and 3D printing.</p></article><details><summary>How I build with AI ↗</summary><p>I define specs, direct implementation, debug, and test.</p><a className="text-link" href="/codex-stats-oct-17-2026.jpg" target="_blank" rel="noreferrer">View the snapshot ↗</a></details></div>
+      <div className="experience-list"><article><h3>Piedmont Consulting Group</h3><p>Co-leading a six-person Berkeley team on Orcana AI’s product, onboarding, research, and go-to-market work.</p><a className="text-link" href="https://pcg-orcana-mvp.vercel.app/" target="_blank" rel="noreferrer">View the MVP ↗</a></article><article><h3>Engineering beyond the screen</h3><p>Berkeley Lab technical programs, workflow automation, and a team-built sorting-trash-can prototype using CAD, Arduino, and 3D printing.</p></article><details><summary>How I build with AI ↗</summary><p>I define specs, direct implementation, debug, and test.</p><a className="text-link" href="/codex-stats-oct-17-2026.jpg" target="_blank" rel="noreferrer">View the snapshot ↗</a></details></div>
     </section>
     <footer id="contact"><p className="kicker">Projects, collaborations, or a good idea</p><a className="footer-title" href={`mailto:${email}`}>Let’s make<br /><em>something.</em> ↗</a><div className="footer-bottom"><a href={`mailto:${email}`}>{email}</a><div><a href="https://github.com/billionairebumblebee" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/vivianbuilds/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={calendly} target="_blank" rel="noreferrer">Book a call ↗</a></div></div><p className="footer-verse">“Let all that you do be done in love.” · 1 Corinthians 16:14</p></footer>
   </main>;
