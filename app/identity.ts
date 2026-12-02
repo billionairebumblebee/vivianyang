@@ -12,7 +12,6 @@ export const founderLinks = [
   { icon: "pinterest", label: "Pinterest · @vivianbuilds", href: "https://www.pinterest.com/vivianbuilds/" },
   { icon: "facebook", label: "Facebook · Vivian Builds", href: "https://www.facebook.com/profile.php?id=61567055964831" },
   { icon: "github", label: "GitHub · billionairebumblebee", href: "https://github.com/billionairebumblebee" },
-  { icon: "calendly", label: "Book a meeting · Calendly", href: "https://calendly.com/vivian_yang-berkeley" },
 ] as const;
 
 export const profileSchema = {
@@ -32,7 +31,7 @@ export const profileSchema = {
       alternateName: "Vivian Builds",
       url: "https://vivianyang.vercel.app/",
       description: founderDescription,
-      sameAs: founderLinks.filter(link => link.icon !== "website" && link.icon !== "calendly" && link.icon !== "cookie").map(link => link.href),
+      sameAs: founderLinks.filter(link => link.icon !== "website" && link.icon !== "cookie").map(link => link.href),
     },
   ],
 };

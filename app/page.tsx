@@ -1,9 +1,8 @@
 "use client";
 
-import "./portfolio.css";
+import { profileSchema } from "./identity";
 
 const email = "vivian_yang@berkeley.edu";
-const calendly = "https://calendly.com/vivian_yang-berkeley";
 const cookieJar = process.env.NEXT_PUBLIC_COOKIE_JAR_URL || "https://cookiejar-vivian.vercel.app";
 const resume = `mailto:${email}?subject=Request%20for%20Vivian%20Yang%27s%20resume`;
 
@@ -127,9 +126,10 @@ const projectOrder = ["Skein", "Money Meow", "ByoGlo", "Oski Sorting Trash Can",
 
 export default function PortfolioPage() {
   return <main className="studio">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema).replace(/</g, "\\u003c") }} />
     <nav className="navigation" aria-label="Main navigation">
       <a className="wordmark" href="#top">vy<span>✳</span></a>
-      <div><a href="#work">Entrepreneur</a><a href="#creator">Creator</a><a href="#builds">Builder</a></div>
+      <div><a href="#work">Entrepreneur</a><a href="#creator">Creator</a><a href="#builds">Builder</a><a href="/links">Links & codes ↗</a><a href="/partnerships">Work with Vivian ↗</a></div>
       <a href="#contact">Say hello ↗</a>
     </nav>
     <header id="top" className="opening">
@@ -200,6 +200,6 @@ export default function PortfolioPage() {
       <div><p className="kicker">A little more about me</p><h2>Engineering mind.<br /><em>Creative energy.</em></h2><p>I study mechanical engineering at UC Berkeley. My work moves between consumer software, physical prototypes, community, and content.</p><a className="text-link" href={resume}>Request my résumé ↗</a></div>
       <div className="experience-list"><article><h3>Piedmont Consulting Group</h3><p>Co-leading a six-person Berkeley team on Orcana AI’s product, onboarding, research, and go-to-market work.</p><a className="text-link" href="https://pcg-orcana-mvp.vercel.app/" target="_blank" rel="noreferrer">View the MVP ↗</a></article><article><h3>Engineering beyond the screen</h3><p>Berkeley Lab technical programs, workflow automation, and a team-built sorting-trash-can prototype using CAD, Arduino, and 3D printing.</p></article><details><summary>How I build with AI ↗</summary><p>I define specs, direct implementation, debug, and test.</p><a className="text-link" href="/codex-stats-oct-17-2026.jpg" target="_blank" rel="noreferrer">View the snapshot ↗</a></details></div>
     </section>
-    <footer id="contact"><p className="kicker">Projects, collaborations, or a good idea</p><a className="footer-title" href={`mailto:${email}`}>Let’s make<br /><em>something.</em> ↗</a><div className="footer-bottom"><a href={`mailto:${email}`}>{email}</a><div><a href="https://github.com/billionairebumblebee" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/vivianbuilds/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={calendly} target="_blank" rel="noreferrer">Book a call ↗</a></div></div><p className="footer-verse">“Let all that you do be done in love.” · 1 Corinthians 16:14</p></footer>
+    <footer id="contact"><p className="kicker">Projects, collaborations, or a good idea</p><a className="footer-title" href={`mailto:${email}`}>Let’s make<br /><em>something.</em> ↗</a><div className="footer-bottom"><a href={`mailto:${email}`}>{email}</a><div><a href="https://github.com/billionairebumblebee" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/vivianbuilds/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div><p className="footer-verse">“Let all that you do be done in love.” · 1 Corinthians 16:14</p></footer>
   </main>;
 }
